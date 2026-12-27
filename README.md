@@ -178,7 +178,3 @@ Then replace `data/questions.jsonl` with questions about your own documents.
 - One run per setting is a small sample, so small differences may be noise.
 - The sample handbook is short and simple.
 - Cost covers the answer call only, not the judge.
-
-## Results
-
-Add your own results table and a screenshot here after real runs.
