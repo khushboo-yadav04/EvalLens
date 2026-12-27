@@ -1,4 +1,131 @@
-# LLM Evaluation Dashboard
+# EvalLens – LLM Evaluation Dashboard
+
+**See how good your AI's answers really are.**
+
+EvalLens is an LLM evaluation dashboard designed to test and measure the performance of AI-powered applications, especially Retrieval-Augmented Generation (RAG) systems. It evaluates AI-generated responses based on accuracy, hallucination, response time, and cost.
+
+The goal is to help developers understand how reliable their AI applications are and compare different models, prompts, and configurations.
+
+## Key Features
+
+- **Answer Accuracy:** Evaluate whether AI-generated answers are correct and relevant.
+- **Hallucination Detection:** Identify responses containing unsupported or incorrect information.
+- **Response Time:** Measure the time taken by AI models to generate answers.
+- **Cost Tracking:** Monitor the estimated cost of model usage.
+- **Model Comparison:** Compare different LLMs based on evaluation results.
+- **Prompt Comparison:** Analyze how different prompts affect response quality.
+- **Evaluation Dashboard:** View evaluation metrics and results in one place.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| FastAPI | Backend API |
+| Ragas | RAG evaluation |
+| SQLite | Database |
+| Streamlit | Dashboard UI |
+
+## How It Works
+
+1. Provide a dataset containing questions and expected answers.
+2. Run the questions through an AI/RAG application.
+3. Collect generated responses and performance metrics.
+4. Evaluate the responses using evaluation metrics.
+5. Compare results across models and configurations.
+6. Analyze the results through the dashboard.
+
+## Project Structure
+
+```text
+EvalLens/
+│
+├── app/
+│   ├── main.py
+│   ├── evaluator.py
+│   ├── metrics.py
+│   └── database.py
+│
+├── data/
+│   └── sample_questions.json
+│
+├── dashboard/
+│   └── app.py
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+*Project structure may evolve during development.*
+
+## Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/khushboo-yadav04/EvalLens.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd EvalLens
+```
+
+**3. Create a virtual environment**
+
+```bash
+python -m venv .venv
+```
+
+**4. Activate the environment**
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+**5. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**6. Run the application**
+
+Run the backend and dashboard using the commands configured in the project.
+
+## Project Goals
+
+- Build a practical LLM evaluation system.
+- Understand RAG evaluation techniques.
+- Improve AI response reliability.
+- Compare LLM performance using measurable metrics.
+- Gain hands-on experience with AI evaluation frameworks and backend development.
+
+## Future Enhancements
+
+- Support for multiple LLM providers.
+- Automated evaluation of large question datasets.
+- Interactive performance comparison charts.
+- Evaluation history and downloadable reports.
+- Integration with existing RAG applications.
+
+## Author
+
+**Khushboo Yadav**
+
+B.Tech Computer Science and Engineering
+
+- GitHub: [khushboo-yadav04](https://github.com/khushboo-yadav04)
+- LinkedIn: [Khushboo Yadav](https://linkedin.com/in/khushbooyadav01/)
+
+---
+
+*EvalLens – Because AI answers should be evaluated, not just generated.*
+
 
 Tests a RAG app on a fixed set of questions and compares models, prompts and chunk sizes.
 
