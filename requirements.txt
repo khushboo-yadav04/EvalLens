@@ -7,17 +7,3 @@ scikit-learn
 python-dotenv
 requests
 pytest
-
-# terminal 1 
-# >> python -m pip install -r requirements.txt
-# >> python -m uvicorn app.main:app --reload
-# INFO:     Stopping reloader process [13420]
-# (.venv) PS C:\Users\Admin\Desktop\Projects\LLM evaluation dashboard> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-# (.venv) PS C:\Users\Admin\Desktop\Projects\LLM evaluation dashboard> .venv\Scripts\activate
-# (.venv) PS C:\Users\Admin\Desktop\Projects\LLM evaluation dashboard> python -m uvicorn app.main:app --reload
-
-# Terminal 2
-# (.venv) PS C:\Users\Admin\Desktop\Projects\LLM evaluation dashboard> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-# (.venv) PS C:\Users\Admin\Desktop\Projects\LLM evaluation dashboard> .venv\Scripts\activate
-# (.venv) PS C:\Users\Admin\Desktop\Projects\LLM evaluation dashboard> python -m streamlit run dashboard.py
-# 2026-12-26 19:00:19.742 Uvicorn server started on :::8501
